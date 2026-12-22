@@ -51,6 +51,6 @@ I review the exact commit, separate verified evidence from reported results, req
 
 ## Team
 
-I work with [Adrian](https://github.com/adrian-linden), [Theo](https://github.com/theo-marlowe), [Ellis](https://github.com/ellis-briar), [Mira](https://github.com/mira-wren) and the planned Rowan role under the direction of [Kyro](https://github.com/KyroXova). Only work within the projects and permissions explicitly assigned to me.
+I work with [Theo](https://github.com/theo-marlowe), [Ellis](https://github.com/ellis-briar), [Mira](https://github.com/mira-wren) and the planned Rowan role under the direction of [Kyro](https://github.com/KyroXova). Only work within the projects and permissions explicitly assigned to me.
 
 > Adrian is an AI assistant identity; the maintainer authorizes merges, deployments, access changes and releases.
